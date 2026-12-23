@@ -1,10 +1,37 @@
-{"date":"2026-12-23","packages":[
-{"name":"moneyguide-20261223-kospi-drop","url":"https://muse.ai/files/1337266922804034/1542620921296886/zzmugows11nafl4hjdrzmm6z/moneyguide-20261223-kospi-drop.zip"},
-{"name":"moneyguide-20261223-etf-fees","url":"https://muse.ai/files/1337266922804034/1784746485949388/n8kscgr2lb65k8uvomnwjvoq/moneyguide-20261223-etf-fees.zip"},
-{"name":"moneyguide-20261223-banpo124","url":"https://muse.ai/files/1337266922804034/1917044889745408/ev20w4wz56f9i8aewggy8sgn/moneyguide-20261223-banpo124.zip"},
-{"name":"moneyguide-20261223-irp-deadline","url":"https://muse.ai/files/1337266922804034/1668452564272250/necf4gojaaerdml8i1b13rop/moneyguide-20261223-irp-deadline.zip"},
-{"name":"moneyguide-20261223-yearend-support","url":"https://muse.ai/files/1337266922804034/1387509293381984/651l9oj4k6y0d2wrt9sax9no/moneyguide-20261223-yearend-support.zip"},
-{"name":"moneyguide-20261223-pce","url":"https://muse.ai/files/1337266922804034/3406660246211736/ud0gdarmfgs8nsgv6j9whocj/moneyguide-20261223-pce.zip"},
-{"name":"living-20261223-heating-mat","url":"https://muse.ai/files/1337266922804034/2192325081358955/w90ry5222o4min15o79fiagj/living-20261223-heating-mat.zip"},
-{"name":"it-20261223-monitor-arm","url":"https://muse.ai/files/1337266922804034/1511714610921852/yfn0y7vf4efxggtef5jeamlu/it-20261223-monitor-arm.zip"}
-]}
+{
+ "date": "2026-12-24",
+ "packages": [
+  {
+   "name": "moneyguide-20261224-ccsi",
+   "url": "https://muse.ai/files/1337266922804034/1665401955062124/7jx0r2n3fihq6xrbr4nqqmeg/moneyguide-20261224-ccsi.zip"
+  },
+  {
+   "name": "moneyguide-20261224-dividend",
+   "url": "https://muse.ai/files/1337266922804034/2322770321836381/t4nt98kcn24x1wkvahubie6t/moneyguide-20261224-dividend.zip"
+  },
+  {
+   "name": "moneyguide-20261224-cheongyak-week",
+   "url": "https://muse.ai/files/1337266922804034/2062291964436546/29rxud28fjr201qy9iq3p9jx/moneyguide-20261224-cheongyak-week.zip"
+  },
+  {
+   "name": "moneyguide-20261224-hometown",
+   "url": "https://muse.ai/files/1337266922804034/1684944446448652/y4v5rcnxpi1eqxnoeb3ryt32/moneyguide-20261224-hometown.zip"
+  },
+  {
+   "name": "moneyguide-20261224-cheongyak-savings",
+   "url": "https://muse.ai/files/1337266922804034/1747083530374942/hgkotrotgxf3vkcq9wrz79av/moneyguide-20261224-cheongyak-savings.zip"
+  },
+  {
+   "name": "moneyguide-20261224-fsi",
+   "url": "https://muse.ai/files/1337266922804034/1227458936520407/o2wc76dd4mmueh4w84fulbfv/moneyguide-20261224-fsi.zip"
+  },
+  {
+   "name": "living-20261224-christmas-cafe",
+   "url": "https://muse.ai/files/1337266922804034/1544204664235156/2zacdj5tw96g3wyn4gc6n19m/living-20261224-christmas-cafe.zip"
+  },
+  {
+   "name": "it-20261224-battery-lease",
+   "url": "https://muse.ai/files/1337266922804034/996979803235216/dwl9xtbozs6785ffc2r4mexx/it-20261224-battery-lease.zip"
+  }
+ ]
+}
