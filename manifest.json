@@ -1,37 +1,13 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "packages": [
-  {
-   "name": "moneyguide-20261226-pension-band",
-   "url": "https://muse.ai/files/1337266922804034/1015393417877127/zo5rt3ec4v4n2ktojf6igwza/moneyguide-20261226-pension-band.zip"
-  },
-  {
-   "name": "moneyguide-20261226-etf-distribution",
-   "url": "https://muse.ai/files/1337266922804034/1032740356565536/utioka5cl1enlu9bw5w1h1wp/moneyguide-20261226-etf-distribution.zip"
-  },
-  {
-   "name": "moneyguide-20261226-last-cheongyak",
-   "url": "https://muse.ai/files/1337266922804034/1916305079553939/mt86zwoc2o4eghoxe0rbztam/moneyguide-20261226-last-cheongyak.zip"
-  },
-  {
-   "name": "moneyguide-20261226-rent-tax",
-   "url": "https://muse.ai/files/1337266922804034/2102687290448472/yqr9crlebxo3ns29mddse0fu/moneyguide-20261226-rent-tax.zip"
-  },
-  {
-   "name": "moneyguide-20261226-pension-payroll",
-   "url": "https://muse.ai/files/1337266922804034/2236284656927714/c2di1qaeotxez3apa367lfud/moneyguide-20261226-pension-payroll.zip"
-  },
-  {
-   "name": "moneyguide-20261226-trade-truce",
-   "url": "https://muse.ai/files/1337266922804034/1168116199194143/p7b8cwr9oeqq06qhbtj9tpx0/moneyguide-20261226-trade-truce.zip"
-  },
-  {
-   "name": "living-20261226-cold-snap",
-   "url": "https://muse.ai/files/1337266922804034/1521730786507646/98mqk48l7yo9iwupl7v29m8f/living-20261226-cold-snap.zip"
-  },
-  {
-   "name": "it-20261226-ai-phone",
-   "url": "https://muse.ai/files/1337266922804034/1492353896211424/dthrlzcmusbpgrp9yz75eoe7/it-20261226-ai-phone.zip"
-  }
+  {"name": "moneyguide-20261227-rate-4pct", "url": "https://muse.ai/files/1337266922804034/1625534956261305/9h4zkpm2bmcmx5b7upbf3kip/moneyguide-20261227-rate-4pct.zip"},
+  {"name": "moneyguide-20261227-dividend-deadline", "url": "https://muse.ai/files/1337266922804034/2384011459117309/nxunciq7n5m6gl8gg51q408x/moneyguide-20261227-dividend-deadline.zip"},
+  {"name": "moneyguide-20261227-cheongyak-deduction", "url": "https://muse.ai/files/1337266922804034/1646928200519661/h2bdaz0u8n1ghkc7p5z2hr7s/moneyguide-20261227-cheongyak-deduction.zip"},
+  {"name": "moneyguide-20261227-card-deduction", "url": "https://muse.ai/files/1337266922804034/1229335779516227/arpch5n2v0vkyugb99yizyz2/moneyguide-20261227-card-deduction.zip"},
+  {"name": "moneyguide-20261227-gov-bond", "url": "https://muse.ai/files/1337266922804034/1932647717894041/aw3vyl93x81wbzaio9yvw6w9/moneyguide-20261227-gov-bond.zip"},
+  {"name": "moneyguide-20261227-stablecoin", "url": "https://muse.ai/files/1337266922804034/1091768277258266/xe08gd0mxyiksuepgc9kapjd/moneyguide-20261227-stablecoin.zip"},
+  {"name": "living-20261227-condensation", "url": "https://muse.ai/files/1337266922804034/1535711108419049/8t4u3qn9268un8pm7naoaljt/living-20261227-condensation.zip"},
+  {"name": "it-20261227-galaxy-s26", "url": "https://muse.ai/files/1337266922804034/1211156644602371/sf5ayty9w6c9hir7n60bosls/it-20261227-galaxy-s26.zip"}
  ]
 }
