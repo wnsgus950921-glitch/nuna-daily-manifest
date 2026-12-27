@@ -1,9 +1,37 @@
-{"date":"2026-12-27","packages":[
-{"name":"moneyguide-20261227-rate-4pct","url":"https://muse.ai/files/1337266922804034/2292568484622473/0yiuyublsz6vfraap9bcs35m/moneyguide-20261227-rate-4pct.zip"},
-{"name":"moneyguide-20261227-dividend-deadline","url":"https://muse.ai/files/1337266922804034/1202164642213038/gtxoj3kwepcby62xn50abn3r/moneyguide-20261227-dividend-deadline.zip"},
-{"name":"moneyguide-20261227-cheongyak-deduction","url":"https://muse.ai/files/1337266922804034/1502143221470612/sbvkaz2tcjo127y0pi7g0fyk/moneyguide-20261227-cheongyak-deduction.zip"},
-{"name":"moneyguide-20261227-card-deduction","url":"https://muse.ai/files/1337266922804034/1462220138977531/887de0r4u4qpk9kitv8agdo2/moneyguide-20261227-card-deduction.zip"},
-{"name":"moneyguide-20261227-gov-bond","url":"https://muse.ai/files/1337266922804034/2234158663856449/mft6ovtxkszyc2pufhj6ka0w/moneyguide-20261227-gov-bond.zip"},
-{"name":"moneyguide-20261227-stablecoin","url":"https://muse.ai/files/1337266922804034/1919213165934825/51ldya0xjeor80hulu9dw1el/moneyguide-20261227-stablecoin.zip"},
-{"name":"living-20261227-condensation","url":"https://muse.ai/files/1337266922804034/3083116428700379/h3s7k0e1d9me3nqkpkpb8dcq/living-20261227-condensation.zip"},
-{"name":"it-20261227-galaxy-s26","url":"https://muse.ai/files/1337266922804034/1192067453437653/n2ezka0ckvoupn59aznv76ul/it-20261227-galaxy-s26.zip"}]}
+{
+ "date": "2026-12-28",
+ "packages": [
+  {
+   "name": "moneyguide-20261228-hbm4e",
+   "url": "https://muse.ai/files/1337266922804034/1153826667259328/ofg376ucut44ujbpuu030m9m/moneyguide-20261228-hbm4e.zip"
+  },
+  {
+   "name": "moneyguide-20261228-major-shareholder",
+   "url": "https://muse.ai/files/1337266922804034/1216910790862128/if7ssi96q6g0v5bw2zpr0bqs/moneyguide-20261228-major-shareholder.zip"
+  },
+  {
+   "name": "moneyguide-20261228-musoonwi",
+   "url": "https://muse.ai/files/1337266922804034/1953120705826450/43abz0pukyhb9i4zdqpijm85/moneyguide-20261228-musoonwi.zip"
+  },
+  {
+   "name": "moneyguide-20261228-yearend-tax",
+   "url": "https://muse.ai/files/1337266922804034/2064278387582213/n4uvwwvu9a3z1n4ygxe0yr4q/moneyguide-20261228-yearend-tax.zip"
+  },
+  {
+   "name": "moneyguide-20261228-pension-900",
+   "url": "https://muse.ai/files/1337266922804034/3814615755354164/6001p5gdfal4gf1m6xrl7os9/moneyguide-20261228-pension-900.zip"
+  },
+  {
+   "name": "moneyguide-20261228-exdividend",
+   "url": "https://muse.ai/files/1337266922804034/1516477263752165/79irg8fglvyupxmjgb7unq4f/moneyguide-20261228-exdividend.zip"
+  },
+  {
+   "name": "living-20261228-humidifier",
+   "url": "https://muse.ai/files/1337266922804034/1493923695470360/dlctkdvfm25v1mr49libuwos/living-20261228-humidifier.zip"
+  },
+  {
+   "name": "it-20261228-monitor-arm",
+   "url": "https://muse.ai/files/1337266922804034/4490376184549545/noboqsj6pl79bddaa2wk8pmz/it-20261228-monitor-arm.zip"
+  }
+ ]
+}
