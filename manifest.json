@@ -1,37 +1,69 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "packages": [
   {
-   "name": "moneyguide-20261229-kospi-drop",
-   "url": "https://muse.ai/files/1337266922804034/1196111482938201/roomzt432qrnh1hky0hqsv9h/moneyguide-20261229-kospi-drop.zip"
+   "name": "moneyguide-20261230-kospi-rebound",
+   "url": "https://muse.ai/files/1337266922804034/1696693835570464/4mstivgaesh41s49g0fewq21/moneyguide-20261230-kospi-rebound.zip"
   },
   {
-   "name": "moneyguide-20261229-market-close",
-   "url": "https://muse.ai/files/1337266922804034/29499771163026526/reb9vrojgpmc08f0foxijvnb/moneyguide-20261229-market-close.zip"
+   "name": "moneyguide-20261230-schd-etf",
+   "url": "https://muse.ai/files/1337266922804034/1730031195449706/854i8o6c5swh4cfu6m63bn0k/moneyguide-20261230-schd-etf.zip"
   },
   {
-   "name": "moneyguide-20261229-cheongyak-today",
-   "url": "https://muse.ai/files/1337266922804034/4372511719676423/mqcjyuznq6r2idssr1uldzjg/moneyguide-20261229-cheongyak-today.zip"
+   "name": "moneyguide-20261230-first-home-tax",
+   "url": "https://muse.ai/files/1337266922804034/1170707835770359/hwyni35mdrnl9mgqjzrzw2be/moneyguide-20261230-first-home-tax.zip"
   },
   {
-   "name": "moneyguide-20261229-monthly-rent-tax",
-   "url": "https://muse.ai/files/1337266922804034/1148870737911872/5l9cax6uupl3lgx5yznv6ffx/moneyguide-20261229-monthly-rent-tax.zip"
+   "name": "moneyguide-20261230-hometown-donation",
+   "url": "https://muse.ai/files/1337266922804034/1143422535367858/zg3qxdaer1d07awtidsv5jmm/moneyguide-20261230-hometown-donation.zip"
   },
   {
-   "name": "moneyguide-20261229-pension-10",
-   "url": "https://muse.ai/files/1337266922804034/1903915610809919/tx0c0z5eaqcvc7ow2fjtp0uq/moneyguide-20261229-pension-10.zip"
+   "name": "moneyguide-20261230-energy-voucher",
+   "url": "https://muse.ai/files/1337266922804034/1830404411576531/lmixfd88x0j0drsmchy0zt6a/moneyguide-20261230-energy-voucher.zip"
   },
   {
-   "name": "moneyguide-20261229-consumer-index",
-   "url": "https://muse.ai/files/1337266922804034/1841029313772331/bero7ti9kdgh5sa7v2ryiz7b/moneyguide-20261229-consumer-index.zip"
+   "name": "moneyguide-20261230-net-buying-term",
+   "url": "https://muse.ai/files/1337266922804034/3588474831333529/58la3bjxf3vjtr8fnua3rbth/moneyguide-20261230-net-buying-term.zip"
   },
   {
-   "name": "living-20261229-sillim-cafe",
-   "url": "https://muse.ai/files/1337266922804034/2088157015891106/ctfx664td9fmhf3jxxghk3y8/living-20261229-sillim-cafe.zip"
+   "name": "living-20261230-small-party",
+   "url": "https://muse.ai/files/1337266922804034/1834869877815509/bjt5fd3wmxalxledbyllrc5q/living-20261230-small-party.zip"
   },
   {
-   "name": "it-20261229-car-battery",
-   "url": "https://muse.ai/files/1337266922804034/3334760643399929/8zob7wasb0a4pyx3ep3vioen/it-20261229-car-battery.zip"
+   "name": "living-20261230-winter-home",
+   "url": "https://muse.ai/files/1337266922804034/1320822733860087/mmpr10zmd5di5ccd7wumqxb5/living-20261230-winter-home.zip"
+  },
+  {
+   "name": "living-20261230-item-review",
+   "url": "https://muse.ai/files/1337266922804034/2649012392191116/18vphhdc1ccek3u1rvrsnb22/living-20261230-item-review.zip"
+  },
+  {
+   "name": "living-20261230-convenience-drink",
+   "url": "https://muse.ai/files/1337266922804034/29598434016490813/ki4lbmh202f7mzuelgt4eai3/living-20261230-convenience-drink.zip"
+  },
+  {
+   "name": "living-20261230-culture-card",
+   "url": "https://muse.ai/files/1337266922804034/1030133626348451/3ds9dv1doeknq2i3fsxz3ks5/living-20261230-culture-card.zip"
+  },
+  {
+   "name": "it-20261230-gleo-guard",
+   "url": "https://muse.ai/files/1337266922804034/3114479148886794/jcnahpp7e2tsujhimb0n6jng/it-20261230-gleo-guard.zip"
+  },
+  {
+   "name": "it-20261230-phone-review",
+   "url": "https://muse.ai/files/1337266922804034/1154647444047528/macyy9kxj777uo46kk6epuqx/it-20261230-phone-review.zip"
+  },
+  {
+   "name": "it-20261230-desk-review",
+   "url": "https://muse.ai/files/1337266922804034/1174296228713477/6tuunrgo37un3lfoi5by99t6/it-20261230-desk-review.zip"
+  },
+  {
+   "name": "it-20261230-honda-exit",
+   "url": "https://muse.ai/files/1337266922804034/2391390448362969/qwvkqd2mhp9onlezjgzj9x0j/it-20261230-honda-exit.zip"
+  },
+  {
+   "name": "it-20261230-yearend-backup",
+   "url": "https://muse.ai/files/1337266922804034/1506020555004863/ujfju9mqe9mnt51iplhf7vfi/it-20261230-yearend-backup.zip"
   }
  ]
 }
